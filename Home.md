@@ -1,6 +1,6 @@
 # HomeDelivery
 
-## 이슈 헤결
+## 이슈 해결
 
 - [sukeun](https://sukeun1997.tistory.com/category/Project/homeDelivery)
 
